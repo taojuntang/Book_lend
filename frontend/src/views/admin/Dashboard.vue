@@ -74,7 +74,7 @@ onUnmounted(() => {
 <style scoped>
 .admin-container {
   min-height: 100vh;
-  background: linear-gradient(135deg, #e8f4fc 0%, #f0f8ff 50%, #e0f2fe 100%);
+  background: #ffffff;
   display: flex;
   flex-direction: column;
   position: relative;
@@ -83,19 +83,19 @@ onUnmounted(() => {
 
 .top-bar {
   height: 56px;
-  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
-  color: white;
+  background: #ffffff;
+  color: #1f2937;
   display: flex;
   align-items: center;
   justify-content: flex-start;
   padding: 0 16px;
-  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+  border-bottom: 1px solid #e5e7eb;
 }
 
 .menu-btn {
   width: 44px;
   height: 44px;
-  background: rgba(255, 255, 255, 0.2);
+  background: #f3f4f6;
   border: none;
   border-radius: 10px;
   display: flex;
@@ -108,13 +108,13 @@ onUnmounted(() => {
 }
 
 .menu-btn:hover {
-  background: rgba(255, 255, 255, 0.3);
+  background: #e5e7eb;
 }
 
 .menu-btn span {
   width: 24px;
   height: 2px;
-  background: white;
+  background: #4b5563;
   margin: 3px 0;
 }
 
@@ -133,7 +133,7 @@ onUnmounted(() => {
   z-index: 100;
   transition: left 0.3s ease;
   overflow-y: auto;
-  box-shadow: 0 4px 20px rgba(59, 130, 246, 0.15);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
 }
 
 .sidebar.show {
@@ -146,7 +146,7 @@ onUnmounted(() => {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+  background: #4b5563;
 }
 
 .sidebar-header h3 {
@@ -191,9 +191,8 @@ onUnmounted(() => {
 
 .sidebar-nav a:hover,
 .sidebar-nav a.router-link-active {
-  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
+  background: #4b5563;
   color: white;
-  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.3);
 }
 
 .logout {
@@ -223,10 +222,9 @@ onUnmounted(() => {
   left: 0;
   right: 0;
   bottom: 0;
-  background: rgba(59, 130, 246, 0.2);
+  background: rgba(0, 0, 0, 0.3);
   z-index: 99;
   display: none;
-  backdrop-filter: blur(2px);
 }
 
 .mask.show {

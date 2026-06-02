@@ -26,7 +26,7 @@
 <style>
 .user-layout {
   min-height: 100vh;
-  background: linear-gradient(135deg, #e8f4fc 0%, #f0f8ff 50%, #e0f2fe 100%);
+  background: white;
   display: flex;
   flex-direction: column;
   margin: 0;
@@ -37,14 +37,12 @@
   position: sticky;
   top: 0;
   height: 56px;
-  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
-  color: white;
+  color: black;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 0 16px;
-  z-index: 100;
-  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+  border-bottom: 1px solid #e5e7eb;
 }
 
 .title {
@@ -65,7 +63,6 @@
   display: flex;
   justify-content: space-around;
   padding: 12px 8px;
-  box-shadow: 0 -2px 10px rgba(59, 130, 246, 0.1);
   border-top: 1px solid #e5e7eb;
 }
 
@@ -76,15 +73,14 @@
   font-size: 14px;
   border-radius: 10px;
   transition: all 0.3s ease;
-  flex: 1;
   text-align: center;
 }
 
 .nav-menu a:hover,
 .nav-menu a.router-link-active {
-  background: linear-gradient(135deg, #60a5fa 0%, #3b82f6 100%);
-  color: white;
-  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+  background: white;
+  color: black;
+  box-shadow: 0 4px 12px rgba(124, 126, 131, 0.4);
 }
 
 @media (min-width: 768px) {
