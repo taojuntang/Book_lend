@@ -1,6 +1,6 @@
 import axios from 'axios'
 
-const BASE_URL = ' https://generous-greeting-drudge.ngrok-free.dev/api/auth'
+const BASE_URL = 'http://localhost:8080/api/auth'
 
 export const authApi = {
   login: (data) => {
